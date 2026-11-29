@@ -1,2 +1,2 @@
-//test_file
+#test_file
 print("hello world");
